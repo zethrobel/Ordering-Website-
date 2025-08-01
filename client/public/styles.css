@@ -1,0 +1,60 @@
+body{
+    padding: 3% 7%;
+}
+.logo-padding{
+    padding: 2%;
+}
+.brand-color{
+    color: azure!important;
+}
+.navbar-shadow {
+    box-shadow: 0 4px 8px rgb(1, 58, 99); /* Adjust values as needed */
+}
+.headers{
+    margin: 1%;
+    
+}
+.headers-color{
+    background-color: rgb(73, 161, 228)!important;
+    
+}
+.color-col{
+color: azure!important;
+text-align: center;
+}
+.body-margins{
+   
+    margin: 1%!important;
+}
+.text-align{
+    text-align: center;
+}
+
+@media(max-width:992px){
+
+.form-row{
+    padding-top: 5%;
+}
+}
+.title{
+    padding: 2.5%;
+    color: rgba(4, 128, 22, 0.647);
+}
+.align{
+    align-items: center;
+}
+.btn-align{
+    align-content: center!important;
+}
+
+.footer{
+    font-weight: lighter;
+    color: rgb(3, 133, 40);
+}
+.footer:hover{
+    color: rgb(7, 33, 1);
+}
+
+.footer a{
+   color: rgb(3, 133, 40); 
+}
